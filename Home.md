@@ -1,1 +1,1 @@
-Welcome to the Kevv55 wiki!
+Welcome to my wiki, here you will find documentation and explanation of concepts I found interesting and that were worth a second read
