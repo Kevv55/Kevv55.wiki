@@ -1,0 +1,1 @@
+Fetch is a JavaScript web API that allows us to make network requests.
