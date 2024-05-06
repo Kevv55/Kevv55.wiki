@@ -43,6 +43,33 @@ fetch(url, fetchParams)
 
 ```
 
+## Code demo
+The following code makes fetches the names and age of Star Wars characters:
+```
+
+const fetchParams = {
+  method: "GET",
+  mode: "cors",
+  cache: "default"
+};
+
+const url = "https://swapi.co/api/people/";
+
+fetch(url, fetchParams)
+  .then(res => {
+    if (!res.ok) {
+      throw new Error(res.statusText);
+    }
+    return res.json();
+  })
+  .then(data => {
+    const characters = data.results;
+    let characterData = [];
+    characters.forEach(function(character) {
+      characterData.push([character.name, parseInt(character.height)]);
+    });
+
+```
 
 ### References:
 https://blog.zingsoft.com/how-to-make-a-chart-using-fetch-rest-apis/
