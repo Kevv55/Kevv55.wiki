@@ -83,3 +83,4 @@ fetch(url, fetchParams)
 
 ### References:
 https://blog.zingsoft.com/how-to-make-a-chart-using-fetch-rest-apis/
+https://www.digitalocean.com/community/tutorials/how-to-use-the-javascript-fetch-api-to-get-data
