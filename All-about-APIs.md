@@ -4,7 +4,7 @@ fetch(url)
     .then((response) => {
       return response.json();
     })
-    .then((data) => {})
+    .then((data) => {// do something with the data})
 ```
 
 ## Fetch()
