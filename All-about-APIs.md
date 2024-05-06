@@ -17,5 +17,32 @@ const fetchParams = {
 };
 ```
 
+Method refers to the type of network request we want to make. This can be any of the normal HTTP verbs like GET, POST, etc. 
+Mode also refers to the type of network request being made. However, this time we will specify if we are fetching resources within our own domain or cross-origin from another domain. 
+
+The following returns a promise by default:
+```const fetchParams = {
+  method: 'GET',
+  mode: 'cors'
+};
+
+const url = "https://swapi.co/api/people/";
+
+fetch(url, fetchParams)
+```
+We can chain a ```.then()``` to the function, which returns a response object. We then pass this response object as a parameter in the callback function.
+
+```
+
+fetch(url, fetchParams)
+  .then(res => {
+    if (!res.ok) {
+      throw new TypeError(res.statusText);
+    }
+  })
+
+```
+
+
 ### References:
 https://blog.zingsoft.com/how-to-make-a-chart-using-fetch-rest-apis/
