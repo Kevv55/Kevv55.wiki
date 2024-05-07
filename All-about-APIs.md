@@ -86,6 +86,16 @@ Throttling is a pattern that we can limit the times it fires an event. So, no ma
 
 Debounce limits the times an event fires. The difference is with this technique, no matter how many times the user fires the event, the function will be executed only after a specific time after the last fired.
 
+```
+let timeout;
+var debounce = function(func, delay) {
+  clearTimeout(timeout);
+
+  timeout = setTimeout(func, delay);
+};
+```
+
+
 ### References:
 https://blog.zingsoft.com/how-to-make-a-chart-using-fetch-rest-apis/
 https://www.digitalocean.com/community/tutorials/how-to-use-the-javascript-fetch-api-to-get-data
