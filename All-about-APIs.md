@@ -85,6 +85,7 @@ fetch(url, fetchParams)
 Throttling is a pattern that we can limit the times it fires an event. So, no matter how many times the user can trigger this, it executes only once in a specific time interval.
 
 Debounce limits the times an event fires. The difference is with this technique, no matter how many times the user fires the event, the function will be executed only after a specific time after the last fired.
+Example of Debouncing:
 
 ```
 let timeout;
@@ -92,6 +93,20 @@ var debounce = function(func, delay) {
   clearTimeout(timeout);
 
   timeout = setTimeout(func, delay);
+};
+```
+
+Example of Throttling:
+
+```
+let timeout;
+const throttle = (func, limit) => {
+  if (!timeout) {
+    func();
+    timeout = setTimeout(function() {
+      timeout = undefined;
+    }, limit);
+  }
 };
 ```
 
