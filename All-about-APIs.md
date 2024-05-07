@@ -81,6 +81,11 @@ fetch(url, fetchParams)
 
 ```
 
+# Throttling and Debouncing
+Throttling is a pattern that we can limit the times it fires an event. So, no matter how many times the user can trigger this, it executes only once in a specific time interval.
+
+Debounce limits the times an event fires. The difference is with this technique, no matter how many times the user fires the event, the function will be executed only after a specific time after the last fired.
+
 ### References:
 https://blog.zingsoft.com/how-to-make-a-chart-using-fetch-rest-apis/
 https://www.digitalocean.com/community/tutorials/how-to-use-the-javascript-fetch-api-to-get-data
