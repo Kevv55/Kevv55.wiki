@@ -22,3 +22,9 @@ From the snipped above, what happens is the useEffect() is used whenever somethi
 
 ## useContext()
 Is a mechanism that allows to share data without passing props
+
+## useRef()
+Refs let a component hold some information that isn’t used for rendering like a DOM node or a timeout ID. Unlike with state, updating a ref does not re-render your component. Refs are an “escape hatch” from the React paradigm. They are useful when you need to work with non-React systems, such as the built-in browser APIs.
+
+#Important concepts
+The Document Object Model (DOM) is the data representation of the objects that comprise the structure and content of a document on the web.
