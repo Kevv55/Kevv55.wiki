@@ -1,3 +1,4 @@
+Create a Dockerfile with no extension and put the following
 ```
 # Start your image with a node base image
 FROM node:18-alpine
@@ -23,3 +24,10 @@ EXPOSE 3000
 # Start the app using serve command
 CMD [ "serve", "-s", "build" ]
 ```
+
+In the CLI type in 
+```
+docker build -t welcome-to-docker .
+```
+
+The -t flag tags your image with a name. (welcome-to-docker in this case). And the . lets Docker know where it can find the Dockerfile.
