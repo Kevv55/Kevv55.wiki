@@ -1,3 +1,21 @@
+```
+FROM BASE_IMAGE (can be python:3.9, Node:21)
+
+WORKDIR /app (the working directory)
+(Installing the dependencies needed to run the program)
+(In node we take the package.json file)
+COPY requirements.txt
+
+RUN pip install -no-cache-dir -r requirements.txt
+
+COPY . . (Copying the source code)
+
+EXPOSE 5100 (exposing the 5100 port)
+
+CMD ["python", "app.py"] (commands needed to run the app)
+```
+You can also copy the different images using the COPY command
+
 Create a Dockerfile with no extension and put the following
 ```
 # Start your image with a node base image
@@ -25,9 +43,14 @@ EXPOSE 3000
 CMD [ "serve", "-s", "build" ]
 ```
 
-In the CLI type in 
+In the CLI type in. Don't forget to put to the dot at the end so it knows to build from the current directory.
 ```
 docker build -t welcome-to-docker .
 ```
 
 The -t flag tags your image with a name. (welcome-to-docker in this case). And the . lets Docker know where it can find the Dockerfile.
+
+# To run a container from the terminal
+```
+docker run --rm -d -p 5100:5100/tcp background-remover:latest 
+```
